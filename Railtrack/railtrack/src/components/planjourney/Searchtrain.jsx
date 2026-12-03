@@ -1,4 +1,4 @@
-import React from "react";
+
 import { useState } from "react";
 import Stationinput from "./Stationinput";
 import Card from "../Card";
@@ -8,7 +8,7 @@ import Button from "../Button";
 const Searchtrain = ({ onSearch }) => {
   const [from, setFrom] = useState("ZURICH");
   const [to, setTo] = useState("LONDON");
-  const [via, setVia] = useState("");
+  
 
   const [dateTime, setDateTime] = useState(() => {
     const now = new Date();
@@ -36,7 +36,7 @@ const Searchtrain = ({ onSearch }) => {
     const searchData = {
       from,
       to,
-      via,
+      
       dateTime,
       timeType,
     };
