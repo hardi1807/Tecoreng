@@ -1,4 +1,4 @@
-import React from "react";
+
 import { useNavigate } from "react-router-dom";
 import { Search, Bookmark } from "lucide-react";
 import Card from "../Card";
@@ -7,7 +7,7 @@ import Button from "../Button";
 const HeroBanner = () => {
   const navigate = useNavigate();
   return (
-    <Card className="overflow-hidden border-none bg-gradient-to-r from-[#7F233B] via-[#922D47] to-[#B44C66] px-8 py-10 shadow-lg md:px-9 md:py-12">
+    <Card className="overflow-hidden border-none bg-linear-to-r from-[#7F233B] to-[#B44C66] px-8 py-10 shadow-lg md:px-9 md:py-12">
       <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         
         <div className="max-w-3xl space-y-4">
@@ -31,7 +31,7 @@ const HeroBanner = () => {
         </div>
 
         
-        <div className="flex shrink-0 flex-col gap-3 md:min-w-[205px]">
+        <div className="flex shrink-0 flex-col gap-3 md:min-w-51.25">
           <Button
             variant=" cherry"
             onClick={() => navigate("/planjourney")}

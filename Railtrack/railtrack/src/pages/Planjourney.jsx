@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import  { useState } from "react";
 import Searchtrain from "../components/planjourney/Searchtrain";
 import Connectioncard from "../components/planjourney/Connectioncard";
 import { fetchConnections } from "../api/connections";

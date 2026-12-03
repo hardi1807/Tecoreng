@@ -1,5 +1,5 @@
 
-import React from "react";
+
 import { Trash2, Clock, TrainFront } from "lucide-react";
 import Card from "../Card";
 

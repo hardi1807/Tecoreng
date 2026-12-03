@@ -1,5 +1,5 @@
 
-import React, { useContext, useState } from "react";
+import  { useContext, useState } from "react";
 import Tripsheader from "../components/myplans/Tripsheader";
 import Journeycard from "../components/myplans/Journeycard";
 import { SavedJourneysContext } from "../context/SavedJourneysContext";

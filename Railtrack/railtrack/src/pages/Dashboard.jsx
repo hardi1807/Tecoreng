@@ -1,5 +1,4 @@
-import React from "react";
-import Card from "../components/Card";
+
 import HeroBanner from "../components/dashboard/Herobanner";
 import Travelcards from "../components/dashboard/Travelcards";
 import Recentjourneys from "../components/dashboard/Recentjourneys";

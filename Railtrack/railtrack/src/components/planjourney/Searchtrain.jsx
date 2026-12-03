@@ -82,7 +82,7 @@ const Searchtrain = ({ onSearch }) => {
       <div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.2fr_0.5fr_0.95fr] lg:items-end">
           <Stationinput
-            label="DEPATURE STATION"
+            label="DEPARTURE STATION"
             value={from}
             placeholder="Enter departure station"
             onChange={(e) => setFrom(e.target.value)}

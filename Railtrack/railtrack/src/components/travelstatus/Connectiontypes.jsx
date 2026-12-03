@@ -1,4 +1,4 @@
-import React from "react";
+
 import Card from "../Card";
 import { useNavigate } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
@@ -6,7 +6,6 @@ import { ArrowRight } from "lucide-react";
 const Connectiontypes = () => {
   const navigate = useNavigate();
 
-  const directPercentage = 100;
   const transferPercentage = 0;
 
   return (

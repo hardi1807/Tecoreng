@@ -1,5 +1,5 @@
 
-import React, { useContext } from "react";
+import  { useContext } from "react";
 import { ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import Card from "../Card";
