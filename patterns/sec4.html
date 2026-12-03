@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>section4</title>
+  </head>
+  <body>
+    <script>
+      let n = 5;
+      //-----------------binary alternating
+
+      /*    for (let i=1; i<=n; i++){
+        let pattern= ""
+        for (let j=1; j<=i; j++){
+            if( (i+j)%2 === 0){
+               pattern += "1"
+            } else {
+                pattern += "0"
+            }
+        }
+        document.write("<pre>" + pattern  + "</pre>")
+       }   */
+
+      //----------------alphabet right
+
+      /*  for (let i=1; i<=n; i++){
+        let pattern = ""
+        let letter = String.fromCharCode(64+i)
+        for (let j=1; j<=i; j++){
+            pattern += letter
+        }
+
+        document.write("<pre>" + pattern  + "</pre>")
+      }  */
+
+      //---------hourglass star
+
+      /*  for (let i=n; i>=1; i--){
+        let pattern = ""
+        for ( let j=1; j<=n-i; j++){
+             pattern +=" "
+        }
+        for(let k=1; k<= 2*i-1; k++){
+             pattern += "*"
+        }
+         document.write("<pre>" + pattern  + "</pre>")
+     }
+     for (let i=2; i<=n; i++){
+        let pattern = ""
+        for (let j=1; j<=n-i; j++){
+            pattern +=" "
+        }
+        for (let k=1; k<=2*i-1; k++){
+            pattern +="*"
+        }
+         document.write("<pre>" + pattern  + "</pre>")
+     }  */
+
+      //------------hollow daimond pattern
+
+     /* for (let i = 1; i <= 3; i++) {
+        let pattern = "";
+        for (let j = 1; j <= 3 - i; j++) {
+          pattern += " ";
+        }
+        for (let k = 1; k <= 2 * i - 1; k++) {
+          if (k === 1 || k === 2 * i - 1) {
+            pattern += "*";
+          } else {
+            pattern += " ";
+          }
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      }
+       for (let i = 2; i >= 1; i--) {
+        let pattern = "";
+        for (let j = 1; j <= 3 - i; j++) {
+          pattern += " ";
+        }
+        for (let k = 1; k <= 2 * i - 1; k++) {
+          if (k === 1 || k === 2 * i - 1) {
+            pattern += "*";
+          } else {
+            pattern += " ";
+          }
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      } */
+
+     //----------butterflyy 
+     
+   /*  for(let i=1; i<=n; i++){
+        let pattern =""
+        for (let j=1; j<=i; j++){
+            pattern += "*"
+        }
+        for( let j=1; j<= 2*(n-i); j++){
+            pattern +=" "
+        }
+         for (let j=1; j<=i; j++){
+            pattern += "*"
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      } 
+     
+       for(let i=n; i>=1; i--){
+        let pattern =""
+        for (let j=1; j<=i; j++){
+            pattern += "*"
+        }
+        for( let j=1; j<= 2*(n-i); j++){
+            pattern +=" "
+        }
+         for (let j=1; j<=i; j++){
+            pattern += "*"
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      }  */
+
+      for (let i=1; i<=n; i++){
+        let pattern =""
+        for (let j=1; j<= 2*(i-1); j++){
+            pattern += " "
+        }
+        for (let j=i; j<=n; j++){
+            pattern += "*"
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      }
+        for (let i=n; i>=1; i--){
+        let pattern =""
+        for (let j=1; j<= 2*(i-1); j++){
+            pattern += " "
+        }
+        for (let j=i; j<=n; j++){
+            pattern += "*"
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      }
+    </script>
+  </body>
+</html>

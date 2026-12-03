@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //------------- right pyramid
+
+      /*    for (let i=1; i<=5; i++){
+            let pattern = ""
+            for (let j=1; j<=i; j++){
+                pattern += "*"
+            }
+            document.write(pattern + "<br>")
+        } */
+
+      //---------------inverted right half
+
+      /*  for(let i=5; i>=1; i--){
+        let pattern = ""
+        for (let j=1; j<=i; j++){
+            pattern += "*"
+        }
+        document.write(pattern + "<br>")
+      } */
+
+      //--------------------left aligned
+
+     /* for (let i=1; i<=5; i++){
+        let pattern = ""
+        for  (let j=1; j<=5-i; j++){
+            pattern += " "
+        }
+        for(let k=1; k<=i; k++){
+            pattern += "*"
+        }
+        document.write("<pre>"+ pattern + "</pre>" )
+      } */
+
+      //----------------inverted left 
+
+      for (let i=5; i>=1; i--){
+        let pattern =""
+        for (let j=1; j<=5-i; j++){
+            pattern += " "
+        }
+          for(let k=1; k<=i; k++){
+            pattern += "*"
+        }
+        document.write("<pre>"+ pattern + "</pre>" )
+
+      }
+    </script>
+  </body>
+</html>

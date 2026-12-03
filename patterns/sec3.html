@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>section3</title>
+  </head>
+  <body>
+    <script>
+      let n = 5;
+      //--------------numberss
+
+      /*
+      for (let i=1; i<=n; i++){
+        let pattern = ""
+        for (let j=1; j<=i; j++){
+            pattern += i
+        }
+        document.write("<pre>"+ pattern + "</pre>")
+      } */
+
+      //---------flyoid triangle
+
+      /* let num=1
+
+   for (let i=1; i<=n; i++){
+    let pattern = ""
+    for(let j=1; j<=i; j++){
+        pattern += num + " "
+        num++
+    }
+     document.write("<pre>"+ pattern + "</pre>")
+
+   }  */
+
+      for (let i = 1; i <= n; i++) {
+        let pattern = "";
+        for (let j = 1; j <= n - i; j++) {
+          pattern += " ";
+        }
+        for (let k = 1; k <= i; k++) {
+          pattern += k;
+        }
+        for (let j = i - 1; j >= 1; j--) {
+          pattern += j;
+        }
+        document.write("<pre>" + pattern + "</pre>");
+      }
+    </script>
+  </body>
+</html>
